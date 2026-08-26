@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhib Khan | AI Engineer</title>
+  <meta name="description" content="Muhib Khan — AI Engineer specializing in machine learning, LLMs, and intelligent systems." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader"><div class="loader-spinner"></div></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Muhib<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-small nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting reveal">👋 Hello, I'm</p>
+        <h1 class="hero-name reveal">Muhib Khan</h1>
+        <h2 class="hero-role reveal">
+          <span id="typed"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc reveal">
+          I design and build intelligent systems — from machine learning models
+          to production-ready AI applications powered by LLMs, computer vision,
+          and data-driven pipelines.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="assets/resume.pdf" class="btn btn-outline" download>Download CV</a>
+        </div>
+        <div class="hero-socials reveal">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.08.78 2.17v3.22c0 .3.21.66.79.55A10.51 10.51 0 0 0 23.5 12c0-6.27-5.23-11.5-11.5-11.5Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <a href="mailto:hello@muhibkhan.dev" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M22 4H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 2-10 7L2 6h20ZM2 18V8l10 7 10-7v10H2Z"/></svg>
+          </a>
+          <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24"><path d="M18.9 2h3.6l-7.86 8.98L24 22h-7.3l-5.72-7.48L4.4 22H.8l8.4-9.6L0 2h7.48l5.17 6.84L18.9 2Zm-1.26 18h2L6.5 3.9H4.35L17.64 20Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="avatar-ring">
+          <div class="avatar-circle">MK</div>
+          <div class="orbit-badge badge-1">🐍 Python</div>
+          <div class="orbit-badge badge-2">🤗 HF</div>
+          <div class="orbit-badge badge-3">⚡ PyTorch</div>
+          <div class="orbit-badge badge-4">🧠 LLMs</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="section-tag reveal">About Me</p>
+      <h2 class="section-title reveal">Turning Data Into Intelligent Solutions</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm Muhib Khan, an AI Engineer passionate about building intelligent systems
+            that solve real-world problems. I specialize in designing, training, and
+            deploying machine learning and deep learning models — from classical ML
+            pipelines to large language model (LLM) applications and computer vision systems.
+          </p>
+          <p>
+            My work spans the full AI lifecycle: data engineering, model development,
+            experimentation, and shipping production-ready APIs and applications. I enjoy
+            working at the intersection of research and engineering, turning promising
+            ideas into reliable, scalable products.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <h3 data-count="20">0</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat">
+              <h3 data-count="3">0</h3>
+              <p>Years of Experience</p>
+            </div>
+            <div class="stat">
+              <h3 data-count="10">0</h3>
+              <p>Happy Clients</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-card">
+            <div class="hc-icon">🎯</div>
+            <h3>Machine Learning</h3>
+            <p>Building and fine-tuning models for classification, prediction, and NLP tasks.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hc-icon">🧠</div>
+            <h3>LLM Engineering</h3>
+            <p>Prompt engineering, RAG pipelines, and fine-tuning with OpenAI &amp; open-source LLMs.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hc-icon">👁️</div>
+            <h3>Computer Vision</h3>
+            <p>Object detection, image classification, and real-time vision pipelines.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hc-icon">🚀</div>
+            <h3>MLOps &amp; Deployment</h3>
+            <p>Packaging and shipping models as scalable APIs with Docker and cloud platforms.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <p class="section-tag reveal">What I Know</p>
+      <h2 class="section-title reveal">Skills &amp; Technologies</h2>
+
+      <div class="skills-grid reveal">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Python</span><span>SQL</span><span>JavaScript</span><span>Bash</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>AI / ML Frameworks</h3>
+          <div class="skill-tags">
+            <span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Hugging Face</span><span>Keras</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>LLMs &amp; NLP</h3>
+          <div class="skill-tags">
+            <span>OpenAI API</span><span>LangChain</span><span>RAG</span><span>Transformers</span><span>Prompt Engineering</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Data &amp; Backend</h3>
+          <div class="skill-tags">
+            <span>Pandas</span><span>NumPy</span><span>FastAPI</span><span>Flask</span><span>PostgreSQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span>Docker</span><span>Git &amp; GitHub</span><span>AWS</span><span>Google Cloud</span><span>Jupyter</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Other</h3>
+          <div class="skill-tags">
+            <span>Computer Vision</span><span>MLOps</span><span>REST APIs</span><span>Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <p class="section-tag reveal">My Work</p>
+      <h2 class="section-title reveal">Featured Projects</h2>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-1">🤖</div>
+          <div class="project-body">
+            <h3>Intelligent Document Q&amp;A (RAG)</h3>
+            <p>A retrieval-augmented generation system that answers questions over large document collections using LLMs and vector search.</p>
+            <div class="project-tags">
+              <span>Python</span><span>LangChain</span><span>OpenAI</span><span>FastAPI</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-2">👁️</div>
+          <div class="project-body">
+            <h3>Real-Time Object Detection</h3>
+            <p>A computer vision pipeline for real-time object detection and tracking using YOLO, deployed as a lightweight web app.</p>
+            <div class="project-tags">
+              <span>PyTorch</span><span>YOLOv8</span><span>OpenCV</span><span>Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-3">📊</div>
+          <div class="project-body">
+            <h3>Predictive Analytics Dashboard</h3>
+            <p>An end-to-end ML dashboard forecasting business KPIs from historical data, with interactive visualizations.</p>
+            <div class="project-tags">
+              <span>Scikit-learn</span><span>Pandas</span><span>Flask</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-4">💬</div>
+          <div class="project-body">
+            <h3>Custom Fine-Tuned Chat Assistant</h3>
+            <p>A domain-specific conversational assistant fine-tuned on custom datasets for customer support automation.</p>
+            <div class="project-tags">
+              <span>Transformers</span><span>Hugging Face</span><span>LoRA</span><span>Python</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-5">🔊</div>
+          <div class="project-body">
+            <h3>Speech-to-Insights Pipeline</h3>
+            <p>An audio processing pipeline that transcribes speech and extracts sentiment and key topics using NLP models.</p>
+            <div class="project-tags">
+              <span>Whisper</span><span>NLP</span><span>Python</span><span>AWS</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-thumb thumb-6">🧬</div>
+          <div class="project-body">
+            <h3>Image Classification API</h3>
+            <p>A production-ready image classification service exposed via REST API, containerized and deployed to the cloud.</p>
+            <div class="project-tags">
+              <span>TensorFlow</span><span>FastAPI</span><span>Docker</span><span>GCP</span>
+            </div>
+            <div class="project-links">
+              <a href="#" target="_blank" rel="noopener">Live Demo →</a>
+              <a href="#" target="_blank" rel="noopener">GitHub →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <p class="section-tag reveal">My Journey</p>
+      <h2 class="section-title reveal">Experience &amp; Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 — Present</span>
+            <h3>AI Engineer</h3>
+            <h4>Freelance / Independent Projects</h4>
+            <p>Designing and deploying machine learning &amp; LLM-powered applications for clients, covering everything from data pipelines to production APIs.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 — 2024</span>
+            <h3>Machine Learning Intern</h3>
+            <h4>Tech Company</h4>
+            <p>Worked on model development, data preprocessing, and experimentation for computer vision and NLP use cases.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2020 — 2024</span>
+            <h3>Bachelor's Degree in Computer Science</h3>
+            <h4>University</h4>
+            <p>Focused on artificial intelligence, machine learning, and software engineering fundamentals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="section-tag reveal">Get In Touch</p>
+      <h2 class="section-title reveal">Let's Build Something Great</h2>
+      <p class="contact-sub reveal">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="ci-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@muhibkhan.dev</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Pakistan (Open to Remote Work)</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon">🔗</div>
+            <div>
+              <h4>Socials</h4>
+              <p>GitHub · LinkedIn · Twitter/X</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <input type="text" name="subject" placeholder="Subject" required />
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Muhib<span>.</span></a>
+      <p>&copy; <span id="year"></span> Muhib Khan. All rights reserved.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:hello@muhibkhan.dev">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
