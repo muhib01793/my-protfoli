@@ -136,7 +136,7 @@ contactForm.addEventListener('submit', (e) => {
   const message = data.get('message');
 
   const body = `Name: ${name}%0AEmail: ${email}%0A%0A${encodeURIComponent(message)}`;
-  const mailtoLink = `mailto:hello@muhibkhan.dev?subject=${encodeURIComponent(subject)}&body=${body}`;
+  const mailtoLink = `mailto:muhibkhan9795@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
 
   window.location.href = mailtoLink;
   formNote.textContent = "Opening your email client...";
