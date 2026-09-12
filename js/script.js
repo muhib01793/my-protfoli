@@ -48,7 +48,7 @@ function highlightActiveLink() {
 
 // ============ Typing effect ============
 const typedEl = document.getElementById('typed');
-const roles = ['AI Engineer', 'Machine Learning Engineer', 'LLM Developer', 'Problem Solver'];
+const roles = ['AI Engineer', 'Generative AI Developer', 'RAG & LangChain Builder', 'Machine Learning Enthusiast'];
 let roleIndex = 0, charIndex = 0, deleting = false;
 
 function typeLoop() {
